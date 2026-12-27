@@ -2,11 +2,11 @@ import React from 'react'
 import LeftSection from './LeftSection'
 import RightSection from './RightSection'
 
-const Center = () => {
+const Center = (props) => {
   return (
-    <div  className='flex p-10 gap-20'>
+    <div  className=' flex p-10 gap-20 h-165 '>
         <LeftSection />
-        <RightSection />
+        <RightSection cards = {props.cards}/>
     </div>
   )
 }

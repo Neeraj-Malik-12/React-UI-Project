@@ -2,11 +2,11 @@ import React from 'react'
 import Navbar from './Navbar'
 import Center from './Center'
 
-const Section1 = () => {
+const Section1 = (props) => {
   return (
-    <div className='bg-amber-800 w-full h-dvh'>
+    <div className='w-full h-dvh '>
       <Navbar />
-      <Center />
+      <Center cards = {props.cards}/>
     </div>
   )
 }
