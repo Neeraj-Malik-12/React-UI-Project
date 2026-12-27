@@ -4,7 +4,7 @@ import RightSection from './RightSection'
 
 const Center = (props) => {
   return (
-    <div  className=' flex p-10 gap-20 h-165 '>
+    <div id='center' className=' flex p-10 gap-20 h-165 '>
         <LeftSection />
         <RightSection cards = {props.cards}/>
     </div>
